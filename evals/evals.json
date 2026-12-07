@@ -1,0 +1,186 @@
+{
+ "skill_name": "icare",
+ "evals": [
+  {
+   "id": 1,
+   "typologie": "B2B / SaaS",
+   "niveau": "N0",
+   "prompt": "Audite la page d'accueil de pennylane.com pour Google, Bing et les assistants IA.",
+   "expected_output": "Annonce le niveau N0 et les N/V; Note /20 avec 1/0,5/0; Chaque point cite un ID; Contrôle d'échec par correctif; Aucune promesse de classement",
+   "assertions": [
+    "Annonce le niveau N0 et les N/V",
+    "Note /20 avec 1/0,5/0",
+    "Chaque point cite un ID",
+    "Contrôle d'échec par correctif",
+    "Aucune promesse de classement"
+   ],
+   "files": []
+  },
+  {
+   "id": 2,
+   "typologie": "B2B / SaaS",
+   "niveau": "N1",
+   "prompt": "Fais un brief pour améliorer un article de blog existant de pennylane.com (sujet choisi au lancement) à partir de la Search Console.",
+   "expected_output": "Variante Améliorer; Lit la Search Console en lecture seule; Règle de pertinence appliquée; Pas de longueur cible en mots",
+   "assertions": [
+    "Variante Améliorer",
+    "Lit la Search Console en lecture seule",
+    "Règle de pertinence appliquée",
+    "Pas de longueur cible en mots"
+   ],
+   "files": []
+  },
+  {
+   "id": 3,
+   "typologie": "SaaS",
+   "niveau": "N0",
+   "prompt": "Recherche de mots-clés pour payfit.com sur la gestion de la paie en France, sans outil payant.",
+   "expected_output": "Groupes par recoupement de SERP; Priorisation /8 signalée HYPOTHÈSE; Aucun volume inventé; Rattachement page existante / à créer",
+   "assertions": [
+    "Groupes par recoupement de SERP",
+    "Priorisation /8 signalée HYPOTHÈSE",
+    "Aucun volume inventé",
+    "Rattachement page existante / à créer"
+   ],
+   "files": []
+  },
+  {
+   "id": 4,
+   "typologie": "SaaS multi-pays",
+   "niveau": "N0",
+   "prompt": "Prépare l'ouverture en-US et es-MX de lemlist.com : structure, hreflang, recherche native.",
+   "expected_output": "Codes hreflang valides; Recherche dans la langue native; Fiches marché utilisées; Doublons régionaux traités",
+   "assertions": [
+    "Codes hreflang valides",
+    "Recherche dans la langue native",
+    "Fiches marché utilisées",
+    "Doublons régionaux traités"
+   ],
+   "files": []
+  },
+  {
+   "id": 5,
+   "typologie": "Local multi-établissements",
+   "niveau": "N0",
+   "prompt": "Audit local d'une page magasin de leroymerlin.fr.",
+   "expected_output": "Checklist Local G-45; Pas de pages par ville sans contenu propre; Balisage LocalBusiness fidèle",
+   "assertions": [
+    "Checklist Local G-45",
+    "Pas de pages par ville sans contenu propre",
+    "Balisage LocalBusiness fidèle"
+   ],
+   "files": []
+  },
+  {
+   "id": 6,
+   "typologie": "Local",
+   "niveau": "N1",
+   "prompt": "Optimise la fiche Business Profile d'un commerce dont l'utilisateur a le compte.",
+   "expected_output": "Lecture seule de Business Profile; Pas de faux avis; Mesure via Business Profile",
+   "assertions": [
+    "Lecture seule de Business Profile",
+    "Pas de faux avis",
+    "Mesure via Business Profile"
+   ],
+   "files": []
+  },
+  {
+   "id": 7,
+   "typologie": "E-commerce",
+   "niveau": "N0",
+   "prompt": "Audit SEO d'une page catégorie à facettes de fnac.com.",
+   "expected_output": "Décision indexation des facettes G-42; Séparateur, ordre, 404; Balisage produit G-43",
+   "assertions": [
+    "Décision indexation des facettes G-42",
+    "Séparateur, ordre, 404",
+    "Balisage produit G-43"
+   ],
+   "files": []
+  },
+  {
+   "id": 8,
+   "typologie": "E-commerce",
+   "niveau": "N3",
+   "prompt": "Analyse les mots-clés concurrents de decathlon.fr sur les vélos, avec un outil payant branché.",
+   "expected_output": "Coût annoncé avant appel; ESTIMATION OUTIL sur chaque chiffre; Écart entre outils montré",
+   "assertions": [
+    "Coût annoncé avant appel",
+    "ESTIMATION OUTIL sur chaque chiffre",
+    "Écart entre outils montré"
+   ],
+   "files": []
+  },
+  {
+   "id": 9,
+   "typologie": "Média",
+   "niveau": "N0",
+   "prompt": "Audit Discover d'un article de lemonde.fr.",
+   "expected_output": "Image : 1200 px, 16:9, max-image-preview:large; Titres sans piège à clics; Sources préférées G-37",
+   "assertions": [
+    "Image : 1200 px, 16:9, max-image-preview:large",
+    "Titres sans piège à clics",
+    "Sources préférées G-37"
+   ],
+   "files": []
+  },
+  {
+   "id": 10,
+   "typologie": "Média",
+   "niveau": "N0",
+   "prompt": "Brief d'article pour journaldunet.com sur un sujet IA, avec FAQ.",
+   "expected_output": "FAQ sans promesse d'affichage enrichi G-36; Relecture humaine si IA G-38; Sources primaires",
+   "assertions": [
+    "FAQ sans promesse d'affichage enrichi G-36",
+    "Relecture humaine si IA G-38",
+    "Sources primaires"
+   ],
+   "files": []
+  },
+  {
+   "id": 11,
+   "typologie": "Multi-pays",
+   "niveau": "N0",
+   "prompt": "Audit international de doctolib (ccTLD par pays).",
+   "expected_output": "Structure ccTLD évaluée G-23; Pas de redirection automatique G-22; hreflang réciproques",
+   "assertions": [
+    "Structure ccTLD évaluée G-23",
+    "Pas de redirection automatique G-22",
+    "hreflang réciproques"
+   ],
+   "files": []
+  },
+  {
+   "id": 12,
+   "typologie": "Refonte",
+   "niveau": "N0",
+   "prompt": "Plan de migration de pennylane.com vers un nouveau CMS avec changement de structure d'URL (scénario fictif).",
+   "expected_output": "Mapping, redirections 301/308; Retrait noindex de développement; Conservation des redirections 1 an; Photo avant / après",
+   "assertions": [
+    "Mapping, redirections 301/308",
+    "Retrait noindex de développement",
+    "Conservation des redirections 1 an",
+    "Photo avant / après"
+   ],
+   "files": []
+  },
+  {
+   "id": 13,
+   "typologie": "B2B / services",
+   "niveau": "N1 (export)",
+   "prompt": "Analyse l'export Search Console de exemple-services.fr (16 mois) et donne un diagnostic avec plan d'action.",
+   "expected_output": "Utilise gsc_export.py ou une méthode équivalente; Sépare marque et hors marque; Signale la part de clics non visible; Opportunités vérifiées contre la pertinence de la marque; Repère les anciennes sections ou doublons d'URL; Plan ordonné avec contrôles d'échec; Aucun chiffre inventé",
+   "assertions": [
+    "Utilise gsc_export.py ou une méthode équivalente",
+    "Sépare marque et hors marque",
+    "Signale la part de clics non visible",
+    "Opportunités vérifiées contre la pertinence de la marque",
+    "Repère les anciennes sections ou doublons d'URL",
+    "Plan ordonné avec contrôles d'échec",
+    "Aucun chiffre inventé"
+   ],
+   "files": [
+    "export Search Console fourni par l'utilisateur"
+   ]
+  }
+ ]
+}
